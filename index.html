@@ -416,9 +416,14 @@ footer a{color:#fff}
 
 <script>
 {
-/* ===== LINK DO CHECKOUT =====
-   Cole aqui o link de pagamento. Todos os botões de compra passam a usá-lo. */
-const CHECKOUT_URL = "https://payfast.greenn.com.br/7and2un/offer/8Xodpi?cupom=SEMENTES2027";
+/* ===== LINKS DO CHECKOUT =====
+   Até 31/12/2026 os botões usam o link da promoção de Natal (R$ 19,90).
+   A partir de 01/01/2027 00:00 (horário de Brasília) passam a usar o link de R$ 27.
+   Todos os botões de compra usam o link escolhido aqui. */
+const FIM_PROMOCAO = Date.parse('2027-01-01T00:00:00-03:00');
+const CHECKOUT_URL_NATAL = "https://payfast.greenn.com.br/7and2un/offer/8Xodpi?cupom=SEMENTES2027";
+const CHECKOUT_URL_2027 = "https://payfast.greenn.com.br/214347/offer/8Xodpi";
+const CHECKOUT_URL = Date.now() >= FIM_PROMOCAO ? CHECKOUT_URL_2027 : CHECKOUT_URL_NATAL;
 
 for (const a of document.querySelectorAll('.buy-link')) {
   if (CHECKOUT_URL) { a.href = CHECKOUT_URL; a.rel = 'noopener'; }
@@ -430,7 +435,6 @@ for (const a of document.querySelectorAll('.buy-link')) {
 
 /* ===== PROMOÇÃO DE NATAL =====
    A partir de 01/01/2027 00:00 (horário de Brasília) a página mostra só "R$ 27". */
-const FIM_PROMOCAO = Date.parse('2027-01-01T00:00:00-03:00');
 if (Date.now() >= FIM_PROMOCAO) {
   for (const el of document.querySelectorAll('[data-promo]')) el.remove();
   for (const el of document.querySelectorAll('[data-preco]')) el.textContent = 'R$ 27';
