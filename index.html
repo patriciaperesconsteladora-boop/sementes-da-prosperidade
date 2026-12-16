@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sementes da Prosperidade | Patricia Peres</title>
-<meta name="claude:search" content="Página de vendas do workbook autoguiado Sementes da Prosperidade 2027. Composição editorial de papelaria premium, com texturas de linho, papel e terra, sombras de folhas sob luz natural, mockup realista do workbook e fotografias botânicas e da autora. Landing page com cinco etapas em crescimento, conteúdo incluído, apresentação da autora e oferta final.">
-<meta name="description" content="Sementes da Prosperidade | 2027. Workbook de experiência sistêmica de Patricia Peres | Lugar de Força. R$ 19,90, pagamento único.">
+<meta name="claude:search" content="Página de vendas do planner autoguiado Sementes da Prosperidade 2027. Composição editorial de papelaria premium, com texturas de linho, papel e terra, sombras de folhas sob luz natural, capa do planner e fotografias botânicas e da autora. Landing page com cinco etapas em crescimento, conteúdo incluído, apresentação da autora e oferta final.">
+<meta name="description" content="Sementes da Prosperidade | Planner Sistêmico 2027, de Patricia Peres | Lugar de Força, com duas meditações guiadas em áudio. Promoção de Natal: de R$ 27 por R$ 19,90, pagamento único.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
 <style>
 /* VOICE  occasion, hushed: papelaria premium de bem-estar, acolhedora e cuidadosa
-   IDEA   uma mesa de linho perto da janela: o workbook, sementes, terra e a sombra das folhas
-   PICTURE o workbook realista sob luz natural; fotografias botânicas encaixadas e sobrepostas ao texto
+   IDEA   uma mesa de linho perto da janela: o planner, sementes, terra e a sombra das folhas
+   PICTURE a capa do planner sob luz natural; fotografias botânicas encaixadas e sobrepostas ao texto
    COLOUR linho e papel (off-white, bege), terra (marrom), oliva e sálvia; terracota para preço e compra
    TYPE   Lora regular em vários tamanhos; DM Sans no texto
    LAYOUT abertura contínua sem divisão rígida; seções com textura, fotos sangrando e sobreposições */
@@ -65,7 +65,7 @@ nav .go{border:1px solid var(--brown);padding:9px 16px;border-radius:2px}
 .hero:before{content:'';position:absolute;inset:0;z-index:-1;background:var(--linen-tex);opacity:.75}
 .hero:after{content:'';position:absolute;right:-8%;top:8%;width:62%;height:100%;z-index:-1;background:radial-gradient(closest-side,rgba(185,196,165,.55),rgba(185,196,165,0))}
 .hgrid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,4vw,64px);align-items:center;padding-top:118px;padding-bottom:64px}
-.kicker{font-size:14px;font-weight:500;color:var(--ink);margin-bottom:18px}
+.kicker{font-size:20px;font-weight:500;letter-spacing:.01em;line-height:1.3;color:var(--ink);margin-bottom:16px}
 h1{font-size:clamp(44px,5.4vw,76px);line-height:1;letter-spacing:-.03em;margin-bottom:22px}
 h1 .y{display:block;font-style:italic;font-size:.5em;color:var(--brown);letter-spacing:-.01em;margin-top:10px}
 .sub{font:italic 400 clamp(19px,1.7vw,22px)/1.35 'Lora',serif;color:var(--olive);margin-bottom:26px}
@@ -74,11 +74,17 @@ h1 .y{display:block;font-style:italic;font-size:.5em;color:var(--brown);letter-s
 .offer{display:flex;flex-wrap:wrap;align-items:center;gap:18px 30px;margin-top:32px}
 .price{font:400 clamp(46px,4.6vw,62px)/1 'Lora',serif;color:var(--brown);white-space:nowrap;letter-spacing:-.02em}
 .price small{display:block;font:500 13px 'DM Sans',sans-serif;color:var(--terra-d);margin-top:8px;letter-spacing:.02em}
+.price .de{display:block;margin-bottom:6px;font:400 15px 'DM Sans',sans-serif;color:var(--muted);text-decoration:line-through;text-decoration-thickness:1px;letter-spacing:0}
+.price span{display:block}
 .facts{display:flex;flex-wrap:wrap;gap:4px 20px;margin:18px 0 0;padding:16px 0 0;list-style:none;font-size:14px;color:var(--ink);border-top:1px solid var(--rule);max-width:560px}
 .facts li{display:flex;align-items:center;gap:8px}
 .facts li:before{content:'';width:5px;height:5px;border-radius:50%;background:var(--olive)}
 
-/* mockup realista */
+/* capa do planner como produto físico */
+.capa-produto{position:relative;width:min(74%,380px);margin:8px 0 24px;transform:rotate(-2.5deg)}
+.capa-produto:before{content:'';position:absolute;inset:0;background:#fffdf9;border-radius:6px;transform:translate(14px,8px) rotate(4deg);box-shadow:0 18px 30px -14px rgba(46,36,26,.3)}
+.capa-produto img{position:relative;width:100%;height:auto;aspect-ratio:900/1273;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.18),-10px 24px 30px -8px rgba(46,36,26,.32),-34px 56px 70px -24px rgba(46,36,26,.28)}
+/* mockup desenhado (não usado) */
 .stage{position:relative;min-height:560px;display:grid;place-items:center}
 .stage .mockimg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:3}
 .stage:has(.mockimg) .book{display:none}
@@ -181,6 +187,7 @@ h1 .y{display:block;font-style:italic;font-size:.5em;color:var(--brown);letter-s
 .fprice .t1{font-size:14px;font-weight:500;color:#E7C0A5;margin-bottom:-12px}
 .fprice .price{color:#FBF7EE;font-size:clamp(64px,7.4vw,104px);line-height:.9}
 .fprice .price small{color:#E7C0A5}
+.fprice .price .de{color:#cfd6c2;font-size:16px;margin-bottom:10px}
 .fprice .cta{width:100%;max-width:380px}
 .fnote{margin:0;font-size:14px;color:#cfd6c2;max-width:380px}
 
@@ -193,7 +200,8 @@ footer a{color:#fff}
 /* barra fixa no celular */
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(250,248,243,.97);border-top:1px solid var(--rule);transform:translateY(110%);transition:transform .3s}
 .sticky.show{transform:none}
-.sticky .price{font-size:24px}
+.sticky .price{font-size:24px;line-height:1}
+.sticky .price .de{font-size:12px;margin-bottom:2px}
 .sticky .cta{min-height:48px;padding:0 16px;font-size:14px}
 
 @media(max-width:1020px){
@@ -212,6 +220,7 @@ footer a{color:#fff}
  .kicker{order:1}.hgrid h1{order:2}.sub{order:3}
  .stage{order:4;min-height:0;padding:10px 0 44px}
  .book{width:min(64vw,280px);margin:10px 0 24px 0}
+ .capa-produto{width:min(62vw,270px);margin:6px 0 18px}
  .promise{order:5}.desc{order:6}.offer{order:7}.facts{order:8}
  .igrid{grid-template-columns:1fr;min-height:0}
  .ident .ph{aspect-ratio:4/5;margin-right:calc(-1*max(5vw,20px));min-height:0}
@@ -274,36 +283,21 @@ footer a{color:#fff}
 <section class="hero" id="topo">
  <div class="in hgrid">
   <div class="htext">
-   <div class="kicker">Workbook de experiência sistêmica</div>
+   <div class="kicker">Planner Sistêmico</div>
    <h1>Sementes da Prosperidade</h1>
    <p class="sub">Cultivando novos caminhos para 2027</p>
    <p class="promise">Escolha o que deseja realizar e transforme esse desejo em atitudes e pequenos passos ao longo do ano.</p>
-   <p class="desc">Um workbook de experiência sistêmica que une autoconhecimento, reflexões e planejamento prático para ajudar você a construir a vida que deseja, no seu próprio ritmo.</p>
+   <p class="desc">Um planner sistêmico que une autoconhecimento, reflexões e planejamento prático para ajudar você a construir a vida que deseja, no seu próprio ritmo.</p>
    <div class="offer">
-    <div class="price">R$ 19,90</div>
+    <div class="price"><s class="de" data-promo>de R$ 27</s><span data-preco>R$ 19,90</span><small class="promo" data-promo>Promoção de Natal até 31/12</small></div>
     <a class="cta buy-link" href="#oferta" data-fallback="#oferta">Quero começar minha jornada <svg viewBox="0 0 22 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 6h20M15 1l5 5-5 5"/></svg></a>
    </div>
    <ul class="facts"><li>Material digital</li><li>Experiência autoguiada</li><li>Pagamento único</li></ul>
   </div>
   <div class="stage">
-   <!-- MOCKUP FINAL: salve o PNG com fundo transparente em imagens/mockup.png e ele substitui o mockup desenhado -->
-   <img class="mockimg" src="imagens/mockup.png" alt="Workbook Sementes da Prosperidade 2027" onerror="this.remove()">
-   <div class="book" id="book" role="img" aria-label="Mockup provisório do workbook Sementes da Prosperidade 2027">
-    <div class="inner" aria-hidden="true"><h4>Janeiro</h4><em>Preparar a terra</em><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="bx"></div><div class="bx"></div><div class="bx"></div><div class="ln"></div><div class="ln"></div></div>
-    <div class="cover">
-     <div class="ctop">
-      <small>PATRICIA PERES | LUGAR DE FORÇA</small>
-      <strong>Sementes da Prosperidade</strong>
-            <em>Cultivando novos caminhos para 2027</em>
-      <hr>
-     </div>
-     <div class="cbot"><span>WORKBOOK DE EXPERIÊNCIA SISTÊMICA</span></div>
-    </div>
-    <i class="seed" style="left:-14%;bottom:4%;transform:rotate(30deg)"></i>
-    <i class="seed" style="left:-6%;bottom:-3%;transform:rotate(-20deg) scale(.85)"></i>
-    <i class="seed" style="left:-19%;bottom:-6%;transform:rotate(70deg) scale(.9)"></i>
-   </div>
-   <div class="cap">Mockup provisório • imagem final a inserir</div>
+   <figure class="capa-produto">
+    <img src="imagens/capa-planner.webp" alt="Capa do Sementes da Prosperidade, Planner Sistêmico 2027" width="900" height="1273">
+   </figure>
   </div>
  </div>
 </section>
@@ -346,8 +340,8 @@ footer a{color:#fff}
    </figure>
   </div>
   <ol class="rise">
-   <li class="st"><span class="n">01</span><h3>Preparar a terra</h3><p>Olhar para 2026 e reconhecer conquistas, aprendizados e comportamentos que deseja transformar.</p></li>
-   <li class="st"><span class="n">02</span><h3>Plantar a semente</h3><p>Escolher um desejo significativo para sua vida.</p></li>
+   <li class="st"><span class="n">01</span><h3>Plantar a semente</h3><p>Encontrar o futuro que deseja e escolher um desejo significativo para sua vida.</p></li>
+   <li class="st"><span class="n">02</span><h3>Preparar a terra</h3><p>Olhar para 2026 e reconhecer conquistas, aprendizados e comportamentos que deseja transformar.</p></li>
    <li class="st"><span class="n">03</span><h3>Colocar a vida em movimento</h3><p>Refletir sobre o dar e o receber e reconhecer seus recursos.</p></li>
    <li class="st"><span class="n">04</span><h3>Cultivar a semente</h3><p>Definir pequenos passos, registrar avanços e rever escolhas.</p></li>
    <li class="st"><span class="n">05</span><h3>Reconhecer a colheita</h3><p>Valorizar suas conquistas e perceber o que mudou em você.</p></li>
@@ -368,8 +362,8 @@ footer a{color:#fff}
    </div>
   </div>
   <div class="items">
-   <div class="it"><h3>Workbook digital em PDF</h3><p>Reflexões e exercícios escritos sob o olhar sistêmico, para consultar ou imprimir.</p></div>
-   <div class="it"><h3>Duas experiências guiadas em áudio</h3><p>Uma meditação e uma visualização guiadas por mim, que você poderá ouvir sempre que desejar.</p></div>
+   <div class="it"><h3>Planner Sistêmico em PDF</h3><p>52 páginas de reflexões e exercícios sob o olhar sistêmico, com calendário 2027, para usar no digital ou imprimir.</p></div>
+   <div class="it"><h3>Duas meditações guiadas em áudio</h3><p>“Um Encontro no Jardim” e “Movimento em Direção à Vida”, guiadas por mim, para ouvir sempre que desejar pelo link ou QR Code do planner.</p></div>
    <div class="it"><h3>Reflexões e planejamento mensal</h3><p>Espaços para registrar avanços e definir próximos passos nos 12 meses de 2027.</p></div>
    <div class="it"><h3>Revisão semestral e anual</h3><p>Momentos para rever escolhas e reconhecer os frutos da sua caminhada.</p></div>
   </div>
@@ -403,11 +397,11 @@ footer a{color:#fff}
    <p class="lead">Comece essa experiência no seu próprio ritmo.</p>
   </div>
   <div class="fprice">
-   <div class="t1">Valor especial de lançamento</div>
-   <div class="price">R$ 19,90</div>
+   <div class="t1" data-promo-t1>Promoção de Natal até 31/12</div>
+   <div class="price"><s class="de" data-promo>de R$ 27</s><span data-preco>R$ 19,90</span></div>
    <a class="cta buy-link" href="#oferta" data-fallback="proto">Quero começar minha jornada <svg viewBox="0 0 22 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 6h20M15 1l5 5-5 5"/></svg></a>
    <p class="proto" id="proto" role="status">Protótipo: o link de compra será inserido antes da publicação.</p>
-   <p class="fnote">Produto digital em PDF + dois áudios • Pagamento único • Experiência autoguiada, sem acompanhamento individual.</p>
+   <p class="fnote">Planner digital em PDF + duas meditações em áudio • Pagamento único • Experiência autoguiada, sem acompanhamento individual.</p>
   </div>
  </div>
 </section>
@@ -416,7 +410,7 @@ footer a{color:#fff}
 <footer><div class="in"><span>Patricia Peres | Lugar de Força</span><a href="https://patriciaperes-lugardeforca.vercel.app/">Conheça meu trabalho</a></div></footer>
 
 <div class="sticky" id="sticky" aria-hidden="true">
- <div class="price">R$ 19,90</div>
+ <div class="price"><s class="de" data-promo>de R$ 27</s><span data-preco>R$ 19,90</span></div>
  <a class="cta buy-link" href="#oferta" data-fallback="#oferta" tabindex="-1">Quero começar minha jornada</a>
 </div>
 
@@ -424,7 +418,7 @@ footer a{color:#fff}
 {
 /* ===== LINK DO CHECKOUT =====
    Cole aqui o link de pagamento. Todos os botões de compra passam a usá-lo. */
-const CHECKOUT_URL = "";
+const CHECKOUT_URL = "https://payfast.greenn.com.br/7and2un/offer/8Xodpi?cupom=SEMENTES2027";
 
 for (const a of document.querySelectorAll('.buy-link')) {
   if (CHECKOUT_URL) { a.href = CHECKOUT_URL; a.rel = 'noopener'; }
@@ -433,6 +427,15 @@ for (const a of document.querySelectorAll('.buy-link')) {
   }
 }
 
+
+/* ===== PROMOÇÃO DE NATAL =====
+   A partir de 01/01/2027 00:00 (horário de Brasília) a página mostra só "R$ 27". */
+const FIM_PROMOCAO = Date.parse('2027-01-01T00:00:00-03:00');
+if (Date.now() >= FIM_PROMOCAO) {
+  for (const el of document.querySelectorAll('[data-promo]')) el.remove();
+  for (const el of document.querySelectorAll('[data-preco]')) el.textContent = 'R$ 27';
+  for (const el of document.querySelectorAll('[data-promo-t1]')) el.textContent = 'Pagamento único';
+}
 
 /* barra de compra no celular: aparece depois da abertura e some na oferta */
 const sticky = document.getElementById('sticky');
